@@ -1,7 +1,7 @@
 Master source files for the course notes used in the *Logic* sequence offered by the [Department of Philosophy](https://philosophy.uchicago.edu) at the [University of Chicago](https://www.uchicago.edu). The main branch of this repo contains an always up-to-date, portable version of the notes. Section-specific course sites
 can be generated from this repo using the [coursecraft](https://github.com/anubav/coursecraft) utilities.
 
-## Reading  
+## Reading the Notes
 
 > **Note:** The following instructions assume familiarity with basic git commands. If you're new to git and source control, see [GitHub's quickstart guide](https://docs.github.com/en/get-started/quickstart).
 
@@ -38,7 +38,7 @@ quarto preview --profile instructor && open _book/index.html
 
 The resulting site will include an additional appendix titled 'Solutions to Selected Exercises'.
 
-## Editing
+## Editing the Notes
 
 It is our hope that these course notes will undergo continual improvement through an ongoing collaborative process of revision. We therefore encourage all users to make any corrections, edits, or updates to the notes that improve the content of the material. For quality control, pull requests into the main branch must be approved by course administrators or other authorized users and a pull request will fail a CI check if any tracked file is not correctly formatted. 
 
