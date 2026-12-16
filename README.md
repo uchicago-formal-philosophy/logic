@@ -1,4 +1,9 @@
-Master source files for the course notes used in the *Logic* sequence offered by the [Department of Philosophy](https://philosophy.uchicago.edu) at the [University of Chicago](https://www.uchicago.edu). The main branch of this repo contains an always up-to-date, portable version of the notes. Section-specific course sites
+<img src="static/images/uchicago-formal-philosophy-logo.png" width="150" align="right"  />
+
+
+# Logic
+
+Master source files for the course notes used in the logic sequence offered by the [Department of Philosophy](https://philosophy.uchicago.edu) at the [University of Chicago](https://www.uchicago.edu). The main branch of this repo contains an always up-to-date, portable version of the notes. Section-specific course sites
 can be generated from this repo using the [coursecraft](https://github.com/anubav/coursecraft) utilities.
 
 ## Reading the Notes
