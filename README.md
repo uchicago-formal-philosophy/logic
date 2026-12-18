@@ -69,7 +69,7 @@ It is strongly recommended that all editors use the [Visual Studio Code](https:/
 
 ### Make Edits
 
-5. Open the notes directory in the forked repo in VS Code and edit the files in accordance with the [editing conventions](#editing-conventions) outlined below.
+5. Open the notes directory in the forked repo in VS Code and edit the files in accordance with the [editing conventions](#editing-conventions) outlined below. For editing purposes, the quarto `preview` command should always be run at the project root to ensure that the entire project is rendered. The targeted rendering of specific .qmd files will result in errors, since these files make use of project-wide macros. 
 
 6. Periodically, commit and push changes to the fork, preferably using the [built-in source control support in VS Code](https://code.visualstudio.com/docs/sourcecontrol/quickstart). 
 
@@ -90,11 +90,6 @@ chapters/
 ├── 02-<chapter-02-name>.qmd
 .
 .   (one .qmd file per chapter)
-.
-├── <chapter-01-name>.bib
-├── <chapter-02-name>.bib
-.
-.   (one .bib file per chapter)
 .
 appendices/
 ├── A-<appendix-A-name>.qmd
@@ -137,6 +132,7 @@ static/
 │   .
 │   .   (flat, not separated by chapter)
 │   .
+references.bib  (bibliography containing all references cited throughout the notes)
 assets/         (styles, macros, fonts, header includes) 
 _extensions/    (vendored Quarto extensions, e.g., formula) 
 _quarto.yml     (Quarto project configuration)
@@ -146,16 +142,9 @@ coursecraft.yml (coursecraft portability manifest - see coursecraft documentatio
 
 ### Chapter and Appendix Editing Conventions
 
-Chapters form the main spine of the course notes. Chapter files should be structured coarsely, with one .qmd file per chapter. As the chapter organization may change over time, any extraneous material inserted into a chapter via the quarto `include` directive (e.g., exercises and inserts) should not be organized by chapter. The only exception is a chapter-specific bibliography file, which should be labeled `<chapter-name>.bib` and placed in the `chapters` directory. 
+Chapters form the main spine of the course notes. Chapter files should be structured coarsely, with one .qmd file per chapter. As the chapter organization may change over time, any extraneous material inserted into a chapter via the quarto `include` directive (e.g., exercises and inserts) should not be organized by chapter.
 
-The preamble to the chapter .qmd file should be minimal, and include only a reference to the chapter-specific bibliography file: 
-
-```
----
-bibliography: "<chapter-name>.bib"
----
-```
-All project-wide formatting and configuration options should be specified in `_quarto.yml`.
+The preamble to a chapter .qmd file should be empty. All project-wide formatting and configuration options should be specified in `_quarto.yml`.
 
 ### Conventions to know before editing by hand
 
