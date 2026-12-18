@@ -1,6 +1,3 @@
----
----
-
 # Introduction {#sec-introduction .unnumbered .chapter}
 
 ## Why Study Logic? {#sec-introduction-why-study-logic}
