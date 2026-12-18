@@ -1,5 +1,4 @@
 ---
-bibliography: "argument-validity-proof.bib"
 number-sections: true
 crossref: 
     chapters: true

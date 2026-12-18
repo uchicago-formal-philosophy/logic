@@ -1,6 +1,3 @@
-<img src="static/images/uchicago-formal-philosophy-logo.png" width="150" align="right"  />
-
-
 # Logic
 
 Master source files for the course notes used in the logic sequence offered by the [Department of Philosophy](https://philosophy.uchicago.edu) at the [University of Chicago](https://www.uchicago.edu). The main branch of this repo contains an always up-to-date, portable version of the notes. Section-specific course sites
@@ -8,13 +5,13 @@ can be generated from this repo using the [coursecraft](https://github.com/anuba
 
 ## Reading the Notes
 
-> **Note:** The following instructions assume familiarity with basic git commands. If you're new to git and source control, see [GitHub's quickstart guide](https://docs.github.com/en/get-started/quickstart).
+> **Note:** The following instructions assume familiarity with basic git commands. If you're new to git or source control, see [GitHub's quickstart guide](https://docs.github.com/en/get-started/quickstart).
 
-The course notes are written in the extended [Pandoc](https://pandoc.org/MANUAL.html#pandocs-markdown) markdown syntax (with a few additional custom extensions) used by the open-source technical publishing system, [Quarto](https://quarto.org). Once Quarto has been [installed](https://quarto.org/docs/get-started/) on your system, the quickest way to render the course notes is to clone this repository and run the quarto command `preview`:
+The course notes are written in the [Pandoc](https://pandoc.org/MANUAL.html#pandocs-markdown) markdown syntax (with a few custom extensions) and rendered using the open-source technical publishing system [Quarto](https://quarto.org). Once Quarto has been [installed](https://quarto.org/docs/get-started/) on your system, the quickest way to render and read the course notes is to clone this repository and run the quarto command `preview`:
 
 ```
-git clone https://github.com/anubav/logic-notes.git
-cd logic-notes
+git clone https://github.com/uchicago-formal-philosophy/logic.git
+cd logic
 quarto preview
 ```
 
@@ -27,25 +24,25 @@ The resulting site contains a complete and up-to-date version of the course note
 
 ### Solutions to Exercises
 
-While the course notes includes several numbered exercises, solutions to these exercises are not included in this repository. For the benefit of course instructors and students engages in self-study, a partial collection of solutions  exists in a separate, private repository. To request access to the solutions repository, please contact the [course administrators](mailto:anubav@uchicago.edu). Once access has been granted, solutions can be rendered by cloning the solutions repo into the logic-notes directory and rendering the notes using the instructor render-profile:
+While the course notes include several numbered exercises, solutions to these exercises are not included in this repository. For the benefit of course instructors and students engaged in self-study, a partial collection of solutions  exists in a separate, private repository. To request access to the solutions repository, please contact the [course administrators](mailto:anubav@uchicago.edu). Once access has been granted, solutions can be rendered by cloning the solutions repo into the notes directory and rendering the notes using the instructor render-profile:
 
 ``` 
-cd logic-notes
+cd logic
 git clone <logic-solutions repo url> solutions
 quarto preview --profile instructor
 ```
 
-Or:
+or:
 
 ```
-quarto preview --profile instructor && open _book/index.html
+quarto render --profile instructor && open _book/index.html
 ```
 
 The resulting site will include an additional appendix titled 'Solutions to Selected Exercises'.
 
 ## Editing the Notes
 
-It is our hope that these course notes will undergo continual improvement through an ongoing collaborative process of revision. We therefore encourage all users to make any corrections, edits, or updates to the notes that improve the content of the material. For quality control, pull requests into the main branch must be approved by course administrators or other authorized users and a pull request will fail a CI check if any tracked file is not correctly formatted. 
+It is our hope that these course notes will undergo continual improvement through an ongoing process of collaborative revision. We therefore encourage all users to make any corrections, edits, or updates to the notes that may improve the content of the material. For quality control, pull requests into the main branch must be approved by course administrators or other authorized users and a pull request will fail a CI check if any tracked file is not correctly formatted. 
 
 It is strongly recommended that all editors use the [Visual Studio Code](https://code.visualstudio.com) editor and that edits be made in accordance with the following workflow:
 
@@ -58,10 +55,10 @@ It is strongly recommended that all editors use the [Visual Studio Code](https:/
   
 2. In VS Code, install the [Run on Save](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave) extension. When you save a `.qmd` file, it will automatically be reformatted with semantic line breaks (one sentence per line) to ensure clean git diffs.
 
-3. Fork the [logic-notes](https://github.com/anubav/logic-notes) repo by clicking the fork button on the top-right corner of the repository's page. This will create your own personal copy of the repo under your GitHub account. Clone the forked repo:
+3. Fork the [logic](https://github.com/uchicago-formal-philosophy/logic.git) repo by clicking the fork button on the top-right corner of the repository's page. This will create your own personal copy of the repo under your GitHub account. Clone the forked repo:
   ```
-  git clone https://github.com/<your-username>/logic-notes.git
-  cd logic-notes
+  git clone https://github.com/<your-username>/logic.git
+  cd logic
   ```
 
 4. Install the pre-commit framework to halt commits that fail formatting validation:
@@ -73,27 +70,19 @@ It is strongly recommended that all editors use the [Visual Studio Code](https:/
 ### Make Edits
 
 5. Open the notes directory in the forked repo in VS Code and edit the files in accordance with the [editing conventions](#editing-conventions) outlined below.
-  ```
-  code .
-  ```
 
-6. Periodically, commit and push changes to the fork, either using the [built-in source control support in VS Code](https://code.visualstudio.com/docs/sourcecontrol/quickstart), or manually using the git cli:
-  ```
-  git add -A
-  git commit -m "<brief description of changes made>"
-  git push
-  ```
+6. Periodically, commit and push changes to the fork, preferably using the [built-in source control support in VS Code](https://code.visualstudio.com/docs/sourcecontrol/quickstart). 
 
 ### Pull Request 
 
-7. Once all changes have been made to the fork, create a pull request by visiting the forked repo page on GitHub and clicking "Compare & pull request". This opens a pull request against the upstream [logic-notes](https://github.com/anubav/logic-notes) repo on the main branch. The pull request will get reviewed and either approved or rejected by the course administrators. 
+7. Once all changes have been made to the fork, create a pull request by visiting the forked repo page on GitHub and clicking "Compare & pull request". This opens a pull request against the [upstream repo](https://github.com/uchicago-formal-philosophy/logic.git) on the main branch. The pull request will get reviewed and either approved or rejected by the course administrators. 
 
 
 ## Editing Conventions
 
 ### File Structure
 
-Files in the logic-notes repo should be organized according to the following directory structure:
+Files should be organized according to the following directory structure:
 
 ```
 chapters/                               
@@ -101,6 +90,11 @@ chapters/
 ├── 02-<chapter-02-name>.qmd
 .
 .   (one .qmd file per chapter)
+.
+├── <chapter-01-name>.bib
+├── <chapter-02-name>.bib
+.
+.   (one .bib file per chapter)
 .
 appendices/
 ├── A-<appendix-A-name>.qmd
@@ -142,33 +136,26 @@ static/
 │   └── <img-file-02>.svg
 │   .
 │   .   (flat, not separated by chapter)
-assets/         (styles, macros, fonts, header includes) *DO NOT EDIT*
-_extensions/    (vendored Quarto extensions, e.g., formula) *DO NOT EDIT*
-coursecraft.yml (portability manifest, see coursecraft documentation) *DO NOT EDIT*
+│   .
+assets/         (styles, macros, fonts, header includes) 
+_extensions/    (vendored Quarto extensions, e.g., formula) 
+_quarto.yml     (Quarto project configuration)
+coursecraft.yml (coursecraft portability manifest - see coursecraft documentation)
       
 ```
 
+### Chapter and Appendix Editing Conventions
+
+Chapters form the main spine of the course notes. Chapter files should be structured coarsely, with one .qmd file per chapter. As the chapter organization may change over time, any extraneous material inserted into a chapter via the quarto `include` directive (e.g., exercises and inserts) should not be organized by chapter. The only exception is a chapter-specific bibliography file, which should be labeled `<chapter-name>.bib` and placed in the `chapters` directory. 
+
+The preamble to the chapter .qmd file should be minimal, and include only a reference to the chapter-specific bibliography file: 
 
 ```
-chapters/       one .qmd file per chapter
-appendices/     one .qmd file per appendix
-exercises/      one .qmd file per exercise (flat - not separated by chapter)
-inserts/        shared worked-example fragments
-static/         images, audio
-solutions/      gitignored -- private repo clones in here
-assets/         styles, macros, fonts, header includes
-_extensions/    vendored Quarto extensions (lproof)
-coursecraft.yml portability manifest -- see the coursecraft docs
+---
+bibliography: "<chapter-name>.bib"
+---
 ```
-
-
-
-
-That's it -- `quarto preview` renders everything in this repo (all
-chapters and appendices), no profile needed. The instructor profile
-(`--profile instructor`) adds a solutions appendix on top of this, but
-requires cloning the private `logic-solutions` repo first; see
-"Solutions" below.
+All project-wide formatting and configuration options should be specified in `_quarto.yml`.
 
 ### Conventions to know before editing by hand
 

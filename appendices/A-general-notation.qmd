@@ -1,5 +1,4 @@
 ---
-bibliography: "general-notation.bib"
 number-sections: false
 ---
 

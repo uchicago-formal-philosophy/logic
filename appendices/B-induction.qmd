@@ -1,5 +1,4 @@
 ---
-bibliography: "induction.bib"
 number-sections: false
 ---
 

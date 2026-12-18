@@ -24,6 +24,8 @@ book:
     border: true
     collapse-level: 1
 
+bibliography: references.bib
+
 filters:
   - lproof
 

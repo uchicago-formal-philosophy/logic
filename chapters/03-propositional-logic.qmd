@@ -1,5 +1,4 @@
 ---
-bibliography: "propositional-logic.bib"
 number-sections: true
 crossref: 
     chapters: true

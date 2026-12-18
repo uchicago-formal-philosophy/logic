@@ -1,5 +1,4 @@
 ---
-bibliography: "introduction.bib"
 ---
 
 # Introduction {#sec-introduction .unnumbered .chapter}
