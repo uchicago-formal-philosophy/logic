@@ -1,10 +1,3 @@
----
-number-sections: true
-crossref: 
-    chapters: true
----
-
-{{< include /assets/macros/macros.qmd >}}
 
 # Argument, Validity & Proof {#sec-argument-validity-proof .chapter}
 

@@ -2,7 +2,6 @@
 number-sections: false
 ---
 
-{{< include /assets/macros/macros.qmd >}}
 
 # General Notation {#sec-general-notation .appendix}
 
